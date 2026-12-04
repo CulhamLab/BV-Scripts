@@ -4,7 +4,7 @@ filepath_output_msk = 'BrainMask.msk';
 intensity_threshold = 10;
 
 % Run
-VMR_to_MSK(filepath_input_vmr, filepath_output_msk, intensity_threshold=10)
+VMR_to_MSK(filepath_input_vmr, filepath_output_msk, intensity_threshold=intensity_threshold)
 
 % Output:
 %
